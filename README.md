@@ -16,3 +16,5 @@ Remote or hybrid roles in technical support, web development, or technical sales
 - LinkedIn: https://www.linkedin.com/in/jair-andr%C3%A9s-lagos-pereira-37518a38b/
 - Portfolio website: https://github.com/jair10crack/portfolio-website
 - Expense Tracker CLI: https://github.com/jair10crack/expense-tracker-cli
+- SupportKit (Python): https://github.com/jair10crack/supportkit
+- SupportKit.js (TypeScript): https://github.com/jair10crack/supportkit-js
