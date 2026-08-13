@@ -1,20 +1,33 @@
-# Jair Andrés Lagos Pereira
+### Backend & AI Automation Developer | Systems Engineering @ UIS
 
-Systems Engineering student at Universidad Industrial de Santander (UIS), graduating in 2026.
+I build backend systems and AI-powered tools that solve real problems for real businesses — not just tutorials.
 
-Bilingual (Spanish/English) with experience in technical support, customer service, and team leadership. Currently building web development skills (HTML, CSS, JavaScript, Git, Python) and applying them in real projects.
+**Currently:**
 
-## Background
-- Bilingual (ES/EN) technical support agent, Movistar Spain (Atento), 90%+ customer satisfaction
-- Leadership experience managing teams of up to 15 people
-- Customer-facing experience in retail and food service
+🎓 Systems Engineering student at Universidad Industrial de Santander (UIS), graduating 2027
 
-## Looking for
-Remote or hybrid roles in technical support, web development, or technical sales.
+🤖 Building and shipping AI chatbots for small businesses (customer service automation, 24/7 booking assistants)
 
-## Links
-- LinkedIn: https://www.linkedin.com/in/jair-andr%C3%A9s-lagos-pereira-37518a38b/
-- Portfolio (live): https://jair10crack.github.io/portfolio-website/ | code: https://github.com/jair10crack/portfolio-website
-- Expense Tracker CLI: https://github.com/jair10crack/expense-tracker-cli
-- SupportKit (Python): https://github.com/jair10crack/supportkit
-- SupportKit.js (TypeScript): https://github.com/jair10crack/supportkit-js
+🛠️ Developing open-source tools for support/helpdesk teams (see supportkit below)
+
+**Background:** bilingual (ES/EN) technical support experience, plus hands-on leadership managing teams of up to 15 people — I bring both the engineering and the people-facing communication skills.
+
+**Stack:** Python • FastAPI • SQL • JavaScript/TypeScript • Git • REST APIs • JWT Auth
+
+---
+
+### Featured projects
+
+**ReservaFácil API** — Production-style REST API with JWT auth, full CRUD, and automated tests. Python, FastAPI, SQLModel. https://github.com/jair10crack/reservafacil-api
+
+**supportkit** — Dependency-free Python toolkit for support/helpdesk teams: ticket priority classification, SLA tracking, CSAT analysis. https://github.com/jair10crack/supportkit
+
+**supportkit-js** — TypeScript companion to supportkit. https://github.com/jair10crack/supportkit-js
+
+**AI Chatbot demos** — conversational AI assistants for small businesses, live 24/7 customer support.
+
+---
+
+📍 Bucaramanga, Colombia | Open to remote opportunities
+
+🔗 LinkedIn: https://www.linkedin.com/in/jair-andrés-lagos-pereira-37518a38b/ • Portfolio: https://jair10crack.github.io/portfolio-website/ • Fiverr: https://es.fiverr.com/soy_jair
